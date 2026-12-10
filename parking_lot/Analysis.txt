@@ -1,0 +1,45 @@
+Entities :
+1. parking lot 
+private String parkingLotId;
+private String name;
+private List<Level> levels;
+
+
+2.Level
+ private int levelId;
+private List<ParkingSpot> parkingSpots;
+
+
+
+3.ParkingSpot
+private int spotId;
+private VehicleType supportedVehicleType;
+private boolean isOccupied;
+private Vehicle parkedVehicle;
+
+
+
+4.Vehicle 
+String id , 
+Enum vehicleType,-> Car , bike
+String colour,
+String brand,
+Enum parkingStatus -> Parked/Not parked
+
+
+
+5. Ticket
+ private String ticketId;
+    private Vehicle vehicle;
+    private ParkingSpot parkingSpot;
+
+    private LocalDateTime entryTime;
+    private LocalDateTime exitTime;
+
+    private TicketStatus status;
+
+
+enum TicketStatus {
+    ACTIVE,
+    COMPLETED
+}
