@@ -1,17 +1,18 @@
 package parking_lot.classes;
 
 import java.util.List;
+import java.util.UUID;
 
 public class Level {
-    private int levelId;
+    private String levelId;
     private List<ParkingSpot> parkingSpots;
 
-    public Level(int levelId, List<ParkingSpot> parkingSpots) {
-        this.levelId = levelId;
+    public Level( List<ParkingSpot> parkingSpots) {
+        this.levelId = UUID.randomUUID().toString(); // Generate a unique level ID
         this.parkingSpots = parkingSpots;
     }
 
-    public void setLevelId(int levelId) {
+    public void setLevelId(String levelId) {
         this.levelId = levelId;
     }
 
@@ -19,7 +20,7 @@ public class Level {
         this.parkingSpots = parkingSpots;
     }
 
-    public int getLevelId() {
+    public String getLevelId() {
         return levelId;
     }
 

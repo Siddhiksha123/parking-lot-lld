@@ -8,8 +8,8 @@ public class ParkingLot
    private String parkingLotName;
    private List<Level> levels;
 
-   public ParkingLot(String parkingLotId, String parkingName, List<Level> levels, String parkingLotName) {
-      this.parkingLotId = parkingLotId;
+   public ParkingLot( List<Level> levels, String parkingLotName) {
+      this.parkingLotId = UUID.randomUUID().toString(); // Generate a unique parking lot ID
       this.parkingLotName = parkingLotName;
       this.levels = levels;
    }
@@ -32,6 +32,6 @@ public class ParkingLot
    public void setLevels(List<Level> levels) {
       this.levels = levels;
    }
-   
 
 }
+

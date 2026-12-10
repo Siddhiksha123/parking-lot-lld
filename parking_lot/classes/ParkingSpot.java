@@ -1,19 +1,21 @@
 package parking_lot.classes;
+import java.util.UUID;
+
 import parking_lot.constant.VehicleType;
 
 public class ParkingSpot {
-    private int spotId;
+    private String spotId;
     private VehicleType supportedVehicleType;
     private Vehicle parkedVehicle;
 
-    public ParkingSpot(int spotId, VehicleType supportedVehicleType) {
-        this.spotId = spotId;
+    public ParkingSpot( VehicleType supportedVehicleType) {
+        this.spotId = UUID.randomUUID().toString(); // Generate a unique spot ID
         this.supportedVehicleType = supportedVehicleType;
         this.parkedVehicle = null;
     }
 
     // Getters and Setters
-    public int getSpotId() {
+    public String getSpotId() {
         return spotId;
     }
 
@@ -25,7 +27,7 @@ public class ParkingSpot {
         return parkedVehicle;
     }
 
-    public void setSpotId(int spotId) {
+    public void setSpotId(String spotId) {
         this.spotId = spotId;
     }
 

@@ -1,4 +1,4 @@
-Entities :
+// Entities :
 1. parking lot 
 private String parkingLotId;
 private String name;
@@ -14,17 +14,14 @@ private List<ParkingSpot> parkingSpots;
 3.ParkingSpot
 private int spotId;
 private VehicleType supportedVehicleType;
-private boolean isOccupied;
-private Vehicle parkedVehicle;
+private Vehicle parkedVehicle = null;
 
 
 
 4.Vehicle 
 String id , 
 Enum vehicleType,-> Car , bike
-String colour,
-String brand,
-Enum parkingStatus -> Parked/Not parked
+boolean VehicleParkedStatus -> 0/1
 
 
 
@@ -43,3 +40,15 @@ enum TicketStatus {
     ACTIVE,
     COMPLETED
 }
+
+
+
+
+// Services :
+
+1. vehicle arrives -> see the type of vehicle , search for nearest available spot for that vehicle.
+    
+
+2. if yes -> Assign Car to the available spot  , Ticket generated , change the status of ticket 
+
+ 
